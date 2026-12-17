@@ -5,6 +5,10 @@ shows CPU temperature and usage, system load, active TTY, Wi-Fi signal, and
 the current date and time. On Raspberry Pi systems, it also displays current
 throttling warnings and highlights high temperatures.
 
+## Screenshot
+
+![FBBar running in a framebuffer console](FBBar.png)
+
 # Why
 I noticed when using a size 14 console font on a 7" display (800x640) the
 last 12 horizontal pixel lines were unused and decided to put them to
