@@ -1,0 +1,13 @@
+[Unit]
+Description=Console System Statusbar
+After=multi-user.target
+
+[Service]
+WorkingDirectory=/opt/fbbar
+ExecStart=/usr/bin/python3 /opt/fbbar/fbsysbar_v2.py
+
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
